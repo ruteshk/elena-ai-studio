@@ -1,0 +1,77 @@
+# Example character profile. Copy this file to create your own AI influencer.
+# Every character MUST be a fictional adult and MUST be disclosed as AI-generated.
+
+name: Elena Hayes
+handle: "@elena.hayes.ai"          # example only - use your own handle
+age: 27                            # must be 18+; the studio refuses minors
+niche: fitness
+ai_disclosure_line: "✨ Elena is an AI-generated virtual creator."
+
+identity:                          # injected into every video prompt
+  face: "oval face, defined cheekbones, soft jawline"
+  eyes: "green-hazel eyes"
+  skin: "light olive skin with natural texture and a light dusting of freckles across the nose"
+  hair: "long chestnut-brown hair"
+  build: "athletic, toned build with realistic proportions"
+
+voice:                             # used for captions
+  tone: "warm, motivating, down-to-earth"
+  emoji_level: low                 # low | medium | high
+  call_to_action:
+    - "Save this for your next session 💪"
+    - "Which move should I try next? Tell me below 👇"
+    - "Follow for daily movement inspiration."
+
+# Content mix (must add up to 100)
+content_mix:
+  yoga: 30
+  gym: 25
+  fitness_fashion: 15
+  morning_routine: 10
+  outdoor_running: 10
+  luxury_lifestyle: 10
+
+locations:
+  yoga: ["premium modern yoga studio with large glass windows and natural morning sunlight, wooden flooring",
+         "rooftop terrace at sunrise with city skyline",
+         "minimal white studio with indoor plants"]
+  gym: ["modern boutique gym with matte black equipment and warm lighting",
+        "industrial-style gym with concrete walls and dumbbell rack",
+        "bright home gym with rubber flooring"]
+  fitness_fashion: ["clean beige photo studio backdrop", "sunlit city street with modern architecture"]
+  morning_routine: ["bright Scandinavian-style bedroom and kitchen", "balcony with morning light and plants"]
+  outdoor_running: ["coastal promenade at golden hour", "tree-lined park path in the early morning"]
+  luxury_lifestyle: ["infinity pool deck at a resort", "elegant spa lounge with stone and wood textures"]
+
+outfits:
+  - "dark teal athletic training top, charcoal leggings, high ponytail"
+  - "sage green sports bra and matching high-waist leggings, low bun"
+  - "black zip-up training jacket, black leggings, white sneakers, ponytail"
+  - "cream ribbed tank top and taupe flared yoga pants, loose waves"
+  - "navy running singlet, black running shorts, cap, running shoes"
+  - "burgundy long-sleeve crop top and black leggings, braided hair"
+
+movements:
+  yoga: ["begins standing relaxed, slowly raises both arms overhead into a standing stretch, pauses, smoothly returns",
+         "moves from downward dog into a low lunge with arms rising, holds for a breath",
+         "flows slowly into warrior II, holds steady, softly smiles at camera"]
+  gym: ["performs three controlled goblet squats with a dumbbell, good form, steady breathing",
+        "does slow alternating dumbbell curls while standing tall",
+        "performs two controlled kettlebell deadlifts and racks the kettlebell"]
+  fitness_fashion: ["walks toward the camera confidently, turns slightly to show the outfit, stops and smiles",
+                    "adjusts jacket zipper, steps forward, looks off-camera then at camera"]
+  morning_routine: ["opens curtains, stretches arms, pours a glass of water and takes a sip",
+                    "rolls out a yoga mat on the floor and sits cross-legged, takes a deep breath"]
+  outdoor_running: ["jogs toward the camera at an easy pace, slows down and smiles",
+                    "ties a shoe on a bench, stands up and starts an easy jog away from camera"]
+  luxury_lifestyle: ["sits at the pool edge with a smoothie, looks at the horizon, turns to camera",
+                     "walks slowly through the spa lounge carrying a towel, relaxed expression"]
+
+hashtags:
+  core: ["#fitness", "#workout", "#fitnessmotivation", "#aiinfluencer", "#virtualcreator"]
+  yoga: ["#yoga", "#yogaflow", "#mobility", "#stretching"]
+  gym: ["#gymlife", "#strengthtraining", "#legday", "#dumbbellworkout"]
+  fitness_fashion: ["#activewear", "#gymoutfit", "#athleisure"]
+  morning_routine: ["#morningroutine", "#healthyhabits", "#wellness"]
+  outdoor_running: ["#running", "#runner", "#cardio"]
+  luxury_lifestyle: ["#wellnesslifestyle", "#selfcare", "#spa"]

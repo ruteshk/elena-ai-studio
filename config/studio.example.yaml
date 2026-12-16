@@ -1,0 +1,28 @@
+# Copy to config/studio.yaml (done automatically by `ai-studio init`).
+
+character: characters/elena.yaml
+workspace: workspace              # videos, database and exports live here
+timezone: Asia/Kolkata
+
+video:
+  width: 1080
+  height: 1920
+  min_seconds: 5
+  max_seconds: 30
+  crf: 23
+
+publishing:
+  require_human_approval: true    # cannot be disabled - publishing always needs `ai-studio approve`
+  posting_slots: ["19:30", "22:00"]
+  graph_api_version: v21.0        # update to the current Meta Graph API version
+
+# Suggested daily schedule (IST). Use it with cron or a scheduler of your choice.
+schedule:
+  "07:00": "ai-studio trends"
+  "08:00": "ai-studio plan --days 1"
+  "09:00": "generate videos from exported prompts (manual or your video provider)"
+  "10:00": "ai-studio qc <id>"
+  "12:00": "ai-studio edit <id> && ai-studio caption <id>"
+  "18:00": "human review -> ai-studio approve <id>"
+  "19:30": "ai-studio publish <id> --video-url <public-url>"
+  "next day": "ai-studio analytics"
